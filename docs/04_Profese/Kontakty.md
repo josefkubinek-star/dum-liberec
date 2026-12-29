@@ -25,4 +25,11 @@ Poznámka: statiku zpracuje na základě finálního návrhu od architekta — n
 
 ## Dodavatelé
 
-*(doplnit při výběrovém řízení)*
+### Potenciální řemeslníci
+
+**Petr Kolařík Bobok**
+
+- Zaměření: kompletní rekonstrukce bytů a domů (s certifikací dle inzerátu).
+- Stav: potenciální dodavatel, zatím neosloven.
+- Před případným výběrem ověřit reference, certifikaci, dostupnost a cenovou nabídku.
+- Zdroj: fotografie reklamní cedule, 29. 12. 2026.
