@@ -1,5 +1,11 @@
 # Koncept rekonstrukce – cílový stav
 
+## 3D prohlídka
+
+[Otevřít interaktivní 3D model domu](https://dum-liberec-model.chicmarshmallow16.chatgpt.site)
+
+Model slouží pro představu o uspořádání místností. Rozměry pro realizaci ověříme ve výkresech.
+
 ## Návrhy architekta
 
 | Verze | Datum | Soubor |

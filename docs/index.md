@@ -7,9 +7,13 @@ Projektový deník, rozhodnutí a dokumentace.
 
 ## Aktuální fáze
 
-**Dokončování architektonického návrhu** (červen 2026)
+**Porovnáváme nabídky na rekonstrukci** · prosinec 2026
 
-Vyklízení objektu hotovo. Architektonický design verze 12. 6. 2026 schválen. Zbývá upřesnit finální výstupy PD od architekta, předat statikovi a pak oslovit stavební firmy.
+Pracovní rozpočet GALLOS R3 činí **5,295 mil. Kč včetně DPH**. Zatím chybí ústřední topení a práce na šikminách.
+
+[Prohlédnout rozpočet a nabídku v PDF](08_Rozpocet_a_realizace/Rozpocet_hruby_odhad.md)
+
+[Otevřít interaktivní 3D model domu](https://dum-liberec-model.chicmarshmallow16.chatgpt.site)
 
 ---
 
@@ -22,9 +26,9 @@ Vyklízení objektu hotovo. Architektonický design verze 12. 6. 2026 schválen.
 | Architektonický návrh | ✅ Verze 12. 6. 2026 | Konzultace finálního výstupu PD |
 | Statické posouzení | ⏳ Čeká na finální PD | |
 | Projektová dokumentace | ⏳ Po statice | Interní, bez SP |
-| Oslovování stavebních firem | 🔜 Q3/Q4 2026 | Po PD |
+| Nabídky stavebních firem | Probíhá | GALLOS R3 z 30. 12. 2026 |
 
-> Stavební povolení není potřeba — rekonstrukce se týká pouze interiéru a nezasahuje do pláště stavby.
+> Původní zadání počítalo pouze s interiérem. Nabídka R3 zahrnuje i fasádu, okna a balkony. Rozsah první etapy zatím vybíráme.
 
 ---
 
@@ -48,7 +52,7 @@ Aktuálně platná rozhodnutí — [kompletní log](05_Rozhodnuti_a_zmeny/Decisi
 
 1. Domluvit s Ing. Pražákovou finální rozsah a formát PD
 2. Předat PD statikovi (Ing. Hladký)
-3. Po statickém posouzení — oslovit stavební firmy
+3. Projít s Ing. Svobodou rozsah první etapy a doplnit chybějící ceny
 
 ---
 
